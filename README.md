@@ -1,4 +1,4 @@
-# ✅ Todo App
+# ✅ Taskify
 
 A lightweight, fast, and responsive **Todo app** built with **HTML, CSS, and vanilla JavaScript**. It helps you capture tasks, set priorities, mark items as done, and filter your list—no frameworks or build tools required.
 
